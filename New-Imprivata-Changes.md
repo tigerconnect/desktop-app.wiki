@@ -30,4 +30,4 @@
 
 ### Successful SSO Log In Flow
 
-'TigerConnect' -> 'TigerConnect - External Redirect' -> 'TigerConnect - External Login' -> 'TigerConnect - Logging In' -> 'TigerConnect - Messenger'
+'TigerConnect' -> 'TigerConnect - Login' -> 'TigerConnect - External Redirect' -> 'TigerConnect - External Login' -> 'TigerConnect - Logging In' -> 'TigerConnect - Messenger'
