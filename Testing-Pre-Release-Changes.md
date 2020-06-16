@@ -22,7 +22,11 @@ The following two properties need to be updated to contain the following.
 
 ## Download
 
-- https://github.com/tigertext/web-desktop-app-qa/releases
+**Windows:**<br/>
+https://github.com/tigertext/web-desktop-app-qa/releases/latest/download/TigerConnect-Setup.exe
+
+**Windows (Citrix, auto-update turned off):**<br/>
+https://github.com/tigertext/web-desktop-app-qa/releases/latest/download/TigerConnect-Citrix-Setup.exe
 
 ## Configuration File
 
