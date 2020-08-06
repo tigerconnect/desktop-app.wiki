@@ -3,6 +3,8 @@
 | State | Title | Description |
 | --- | --- | --- |
 | Log In Error | [Common Login Error Messages](#common-login-error-messages) |
+| Username Screen | 'TigerConnect - Login' |
+| Password Screen | 'TigerConnect - Password' |
 | External Redirect | 'TigerConnect - External Redirect' | Before user is redirected to external SSO service |
 | External Login | 'TigerConnect - External Login' | When user comes back from external SSO service but before we process their credentials (login can still fail at this point) |
 | Logged In | 'TigerConnect - Logging In' |
