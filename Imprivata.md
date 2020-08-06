@@ -8,7 +8,6 @@
 | Logged In | 'TigerConnect - Logging In' |
 | Messages Downloaded / Roster Rendered | 'TigerConnect - Messenger' |
 | Session Expired | 'TigerConnect - Session Expired' |
-| Logged Out | 'TigerConnect - Logged Out' |
 | Application Error | 'TigerConnect - Unknown Error' | This can occur when our application crashes & the "Something went wrong" screen is displayed |
 
 ## Common Login Error Messages
