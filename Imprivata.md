@@ -31,8 +31,17 @@ This page describes the titles that Desktop App uses in different flows, for int
 
 ### Successful Normal Log In Flow
 
-'TigerConnect' -> 'TigerConnect - Login' -> 'TigerConnect - Password' -> 'TigerConnect - Logging In' -> 'TigerConnect - Messenger'
+* 'TigerConnect'
+* 'TigerConnect - Login'
+* 'TigerConnect - Password'
+* 'TigerConnect - Logging In'
+* 'TigerConnect - Messenger'
 
 ### Successful SSO Log In Flow
 
-'TigerConnect' -> 'TigerConnect - Login' -> 'TigerConnect - External Redirect' -> 'TigerConnect - External Login' -> 'TigerConnect - Logging In' -> 'TigerConnect - Messenger'
+* 'TigerConnect'
+* 'TigerConnect - Login'
+* 'TigerConnect - External Redirect'
+* 'TigerConnect - External Login'
+* 'TigerConnect - Logging In'
+* 'TigerConnect - Messenger'
