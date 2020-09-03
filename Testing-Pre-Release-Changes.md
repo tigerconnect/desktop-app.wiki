@@ -1,5 +1,3 @@
-# Testing Pre-Release Changes
-
 This page describes how to test pre-release changes to the Desktop App.
 
 ## Current DA 
