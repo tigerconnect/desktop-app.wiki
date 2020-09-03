@@ -22,11 +22,11 @@ The following two properties need to be updated to contain the following.
 
 ### Download
 
-**Windows:**<br/>
-https://github.com/tigertext/web-desktop-app-qa/releases/latest/download/TigerConnect-Setup.exe
-
-**Windows (Admin, auto-update turned off):**<br/>
+* **Windows:**<br/>https://github.com/tigertext/web-desktop-app-qa/releases/latest/download/TigerConnect-Setup.exe
+* **Windows (Admin, auto-update turned off):**<br/>
 https://github.com/tigertext/web-desktop-app-qa/releases/latest/download/TigerConnect-Admin-Setup.exe
+* **Mac:**<br/>https://github.com/tigertext/web-desktop-app-qa/releases/latest/download/TigerConnect.dmg
+* **Linux:**<br/>https://github.com/tigertext/web-desktop-app-qa/releases/latest/download/TigerConnect-latest.deb
 
 ### Configuration File
 
