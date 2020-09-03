@@ -1,4 +1,8 @@
-# Common DA Titles
+# Imprivata
+
+This page describes the titles that Desktop App uses in different flows, for integration with Imprivata.
+
+## Common Desktop App Titles
 
 | State | Title | Description |
 | --- | --- | --- |
