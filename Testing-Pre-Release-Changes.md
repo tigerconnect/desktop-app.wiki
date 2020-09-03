@@ -1,3 +1,5 @@
+This page describes how to test pre-release changes to the Desktop App.
+
 # Current DA 
 
 ## Download
@@ -13,7 +15,7 @@ C:\Users\IEUser\AppData\Local\TigerConnect Inc\TigerConnect Desktop Messenger\Pr
 
 The following two properties need to be updated to contain the following.
 
-- **webConsoleUrl**: https://login.tigerconnect.com/feature/rw-1602-imprivata-title-changes/app/messenger
+- **webConsoleUrl**: https://login.tigerconnect.com/uat/app/messenger
 - **defaultPage**: index.html?apiEnv=prod
 
 ---
@@ -25,16 +27,15 @@ The following two properties need to be updated to contain the following.
 **Windows:**<br/>
 https://github.com/tigertext/web-desktop-app-qa/releases/latest/download/TigerConnect-Setup.exe
 
-**Windows (Citrix, auto-update turned off):**<br/>
-https://github.com/tigertext/web-desktop-app-qa/releases/latest/download/TigerConnect-Citrix-Setup.exe
+**Windows (Admin, auto-update turned off):**<br/>
+https://github.com/tigertext/web-desktop-app-qa/releases/latest/download/TigerConnect-Admin-Setup.exe
 
 ## Configuration File
 
-The file should be located in 
-```sh
-C:\Users\IEUser\AppData\Local\Programs\TigerConnect\resources\app.asar.unpacked\app\config.json
+The file should be located in `%APPDATA%\TigerConnect\config.yaml`
+
+The `targetUrl` property needs to be updated as follows:
+
+```yaml
+targetUrl: "https://login.tigerconnect.com/uat/app/messenger/?apiEnv=prod"
 ```
-
-The following property needs to be updated to contain the following.
-
-- **targetUrl**: https://login.tigerconnect.com/feature/rw-1602-imprivata-title-changes/app/messenger/?apiEnv=prod
