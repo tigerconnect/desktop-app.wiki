@@ -1,12 +1,14 @@
+# Testing Pre-Release Changes
+
 This page describes how to test pre-release changes to the Desktop App.
 
-# Current DA 
+## Current DA 
 
-## Download
+### Download
 
 - https://tigerconnect.com/products/download/
 
-## Configuration File
+### Configuration File
 
 The file should be located in 
 ```sh
@@ -18,11 +20,9 @@ The following two properties need to be updated to contain the following.
 - **webConsoleUrl**: https://login.tigerconnect.com/uat/app/messenger
 - **defaultPage**: index.html?apiEnv=prod
 
----
+## New DA 
 
-# New DA 
-
-## Download
+### Download
 
 **Windows:**<br/>
 https://github.com/tigertext/web-desktop-app-qa/releases/latest/download/TigerConnect-Setup.exe
@@ -30,7 +30,7 @@ https://github.com/tigertext/web-desktop-app-qa/releases/latest/download/TigerCo
 **Windows (Admin, auto-update turned off):**<br/>
 https://github.com/tigertext/web-desktop-app-qa/releases/latest/download/TigerConnect-Admin-Setup.exe
 
-## Configuration File
+### Configuration File
 
 The file should be located in `%APPDATA%\TigerConnect\config.yaml`
 
